@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bittu ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ text-align:center;
+ color:white;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#ff4f81,#bd65d9,#ff9aaf);
+ overflow-x:hidden;
+}
+.container{padding:30px 15px;max-width:650px;margin:auto}
+h1{font-size:38px;text-shadow:0 0 15px #fff}
+.card{
+ background:#ffffff25;
+ backdrop-filter:blur(12px);
+ border:1px solid #ffffff70;
+ border-radius:25px;
+ padding:25px;
+ margin:25px 0;
+ box-shadow:0 8px 25px #8b174d55;
+}
+.gift{font-size:100px;cursor:pointer;animation:bounce 1.4s infinite}
+@keyframes bounce{50%{transform:translateY(-18px) rotate(8deg)}}
+button{
+ padding:14px 25px;
+ border:0;border-radius:30px;
+ background:white;color:#d63384;
+ font-size:17px;font-weight:bold;
+ margin:12px;cursor:pointer;
+}
+button:hover{transform:scale(1.08)}
+#surprise,#letter{display:none}
+#cake{font-size:100px;animation:bounce 1.5s infinite}
+#letter{
+ background:#fff0f6;color:#a31559;
+ padding:22px;border-radius:20px;
+ line-height:1.8;font-size:18px;
+}
+.heart{
+ position:fixed;bottom:-40px;
+ animation:float 6s linear forwards;
+ pointer-events:none;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.confetti{
+ position:fixed;top:-30px;
+ animation:fall 4s linear forwards;
+ pointer-events:none;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(720deg);opacity:0}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>🎂 Happy Birthday Harini! 🎂</h1>
+<h2>💗 My Bittu | My Bindu | My 40 💗</h2>
+<p>My special girlbest friend 😘💋</p>
+
+<div class="card">
+<h2>🎁 A Surprise For You</h2>
+<div class="gift" onclick="openGift()">🎁</div>
+<p>Tap the gift, Bittu! ❤️</p>
+</div>
+
+<div id="surprise">
+
+<div class="card">
+<h2>Your Special Birthday Cake 🎂</h2>
+<div id="cake">🎂</div>
+<h3>🕯️ Make a wish, Bindu! 🕯️</h3>
+<p>😘 💋 💖 😘 💋</p>
+<button onclick="celebrate()">🎉 Celebrate!</button>
+</div>
+
+<div class="card">
+<h2>💌 A Letter From Madhu</h2>
+<button onclick="showLetter()">Open My Heart ❤️</button>
+
+<div id="letter">
+<b>Dear Harini, My Bittu! 😘</b><br><br>
+
+You are not just my girlbest friend.
+You are a beautiful part of my life. ❤️
+
+Your smile is my happiness, your friendship
+is my precious gift, and your presence
+makes every moment special. 🥰
+
+I wish your life is always filled with
+love, laughter, success and endless happiness.
+
+Never stop smiling, Bindu!
+Stay cute, stay crazy and stay the same
+beautiful person forever! 💗
+
+Sending you unlimited hugs and
+millions of virtual kisses! 😘😘😘
+💋💋💋💋
+
+<b>Happy Birthday, My 40! 🎂🎀</b><br><br>
+
+Forever your friend,<br>
+<b>YOUR MADHU ❤️😘</b>
+</div>
+</div>
+
+</div>
+
+<h2>Made With Endless Love ❤️</h2>
+<p>For Harini — From Madhu 😘💋</p>
+
+</div>
+
+<script>
+function openGift(){
+ document.getElementById("surprise").style.display="block";
+ document.getElementById("surprise").scrollIntoView({behavior:"smooth"});
+ for(let i=0;i<50;i++)setTimeout(confetti,i*30);
+}
+function showLetter(){
+ document.getElementById("letter").style.display="block";
+}
+function celebrate(){
+ for(let i=0;i<100;i++)setTimeout(confetti,i*25);
+ alert("Happy Birthday Bittu! 😘💋❤️");
+}
+function confetti(){
+ let c=document.createElement("div");
+ c.className="confetti";
+ c.innerHTML=["💖","🎊","😘","💋","✨","🌸"][Math.floor(Math.random()*6)];
+ c.style.left=Math.random()*100+"vw";
+ c.style.fontSize="25px";
+ document.body.appendChild(c);
+ setTimeout(()=>c.remove(),4000);
+}
+setInterval(()=>{
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML=["❤️","💕","💋","😘","💗","🥰"][Math.floor(Math.random()*6)];
+ h.style.left=Math.random()*100+"vw";
+ h.style.fontSize="25px";
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),6000);
+},350);
+</script>
+
+</body>
+</html>
